@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Cursor workspace state
+.cursor/
+
+# Local build outputs
+/revibe
+*.exe
+*.test
+
+# Generated specs and verification artifacts
+*.spec.md
+*.verify.log
+saved-specs/
+saved-specs-*/
+iteration-*-similarity-*.generated*.txt
+iteration-*-similarity-*.diff.txt
+
+# Local environment and secret material
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
